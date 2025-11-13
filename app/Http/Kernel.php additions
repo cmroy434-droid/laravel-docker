@@ -1,0 +1,4 @@
+protected $routeMiddleware = [
+    // ...
+    'audit' => \App\Http\Middleware\AuditAccess::class,
+];
